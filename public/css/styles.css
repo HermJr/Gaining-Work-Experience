@@ -854,9 +854,4 @@ img {
   .playbook-grid {
     grid-template-columns: 1fr;
   }
-
-  .site-header--home .container {
-    flex-direction: column;
-  }
 }
-
