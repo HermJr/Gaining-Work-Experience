@@ -184,11 +184,13 @@ img {
 
 .nav-links {
   flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
+  align-items: center;
+  gap: 8px 28px;
   flex-direction: row;
   padding: 0;
   display: flex;
+  margin: 0;
+  list-style: none;
 }
 
 .nav-links a {
@@ -852,4 +854,9 @@ img {
   .playbook-grid {
     grid-template-columns: 1fr;
   }
+
+  .site-header--home .container {
+    flex-direction: column;
+  }
 }
+
