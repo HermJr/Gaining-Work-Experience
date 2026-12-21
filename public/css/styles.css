@@ -235,13 +235,6 @@ img {
     var(--white) 50%,
     var(--white) 100%
   );
-<<<<<<< HEAD
-}
-
-.site-header--home .container {
-  flex-wrap: nowrap;
-=======
->>>>>>> e5c6856f55e485a2ae722238b0c830d18be983da
 }
 
 .site-header--home nav {
@@ -842,10 +835,6 @@ img {
 
   .footer-grid {
     grid-template-columns: 1fr;
-  }
-
-  .site-header--home .container {
-    flex-direction: column;
   }
 }
 
